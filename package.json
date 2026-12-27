@@ -1,0 +1,46 @@
+{
+  "name": "dsh-dafeiyu-screen-watch",
+  "version": "0.3.0",
+  "description": "桌宠实时陪伴用户版：看屏幕、开口、在桌宠窗口内听用户说话。目前给 Mac 用，需要允许屏幕录制。",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "PRIVACY.md",
+    "native",
+    "scripts",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dafeiyu",
+    "screen-watch",
+    "desktop-pet",
+    "companionship"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "scripts": {
+    "test": "node tests/offline.mjs",
+    "smoke": "node tests/offline.mjs",
+    "smoke:live-capture": "node tests/smoke.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

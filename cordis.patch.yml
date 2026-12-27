@@ -1,0 +1,5 @@
+# dsh-dafeiyu-screen-watch bundle patch。
+# name 必须逐字等于 package.json 的 name，否则宿主半会被静默丢弃。
+- insert:
+    - id: dsh-dafeiyu-screen-watch
+      name: dsh-dafeiyu-screen-watch
